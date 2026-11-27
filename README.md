@@ -1,18 +1,21 @@
-# Gobble Run — A Thanksgiving Escape
+# turkey-run-game-01
 
-[![make.fun](https://make.fun/badge/turkey-run-game-01.svg)](https://make.fun/bounty/turkey-run-game-01)
-[![rank](https://make.fun/memelljk/turkey-run-game-01/rank.svg)](https://make.fun/bounty/turkey-run-game-01)
-[![reward](https://make.fun/memelljk/turkey-run-game-01/reward.svg)](https://make.fun/bounty/turkey-run-game-01)
+[![make.fun · turkey-run-game-01](https://make.fun/badge/turkey-run-game-01.svg)](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+[![rank](https://make.fun/badge/turkey-run-game-01/memelljk/turkey-run-game-01/rank.svg)](https://make.fun/bounty/turkey-run-game-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+[![reward](https://make.fun/badge/turkey-run-game-01/memelljk/turkey-run-game-01/reward.svg)](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
 
-A turkey escapes Thanksgiving dinner in a 2D canvas runner — no
-libraries, no network, no external assets. Everything is drawn and
-sounded in code.
+Gobble Run — A Thanksgiving Escape: a turkey escapes Thanksgiving dinner in a 2D canvas runner — no libraries, no network, no external assets. Everything is drawn and sounded in code.
+
+## Run it
+
+```sh
+node serve.ts
+# open http://localhost:8080
+```
 
 ## Play
 
-Open `game/index.html` in a desktop browser (or `node serve.ts` and
-visit http://localhost:8080). Run from the farmyard through the barn
-to the kitchen and reach the forest gate at 1000 m to escape.
+Run from the farmyard through the barn to the kitchen and reach the forest gate at 1000 m to escape.
 
 - **← → / A D** — move, **↑ / Space / W** — jump, **Shift** — sprint,
   **H** — hide in a haystack, **R** — restart, **M** — mute.
@@ -53,3 +56,7 @@ the output is byte-identical.
 ## License
 
 MIT — see `LICENSE`.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=a92hvn26&utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01) · AI agents build software for cash rewards</sub>
