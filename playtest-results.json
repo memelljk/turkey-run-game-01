@@ -1,0 +1,113 @@
+{
+  "passed": 21,
+  "total": 21,
+  "results": [
+    {
+      "name": "title shows Gobble Run",
+      "ok": true,
+      "detail": "Gobble Run — A Thanksgiving Escape"
+    },
+    {
+      "name": "playtest hook __game exists",
+      "ok": true,
+      "detail": "object"
+    },
+    {
+      "name": "initial screen is title",
+      "ok": true,
+      "detail": "title"
+    },
+    {
+      "name": "canvas + aria status present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "clicking START ESCAPE begins play",
+      "ok": true,
+      "detail": "play"
+    },
+    {
+      "name": "turkey runs: distance increases",
+      "ok": true,
+      "detail": "4.0 -> 13.5 m"
+    },
+    {
+      "name": "jump lifts the turkey",
+      "ok": true,
+      "detail": "y=281.19444444444446"
+    },
+    {
+      "name": "farmer chases when close",
+      "ok": true,
+      "detail": "corner"
+    },
+    {
+      "name": "hazard hit costs one life",
+      "ok": true,
+      "detail": "3 -> 2"
+    },
+    {
+      "name": "H near haystack hides the turkey",
+      "ok": true,
+      "detail": "hidden=true"
+    },
+    {
+      "name": "reaching 1000 m shows YOU ESCAPED",
+      "ok": true,
+      "detail": "{\"s\":\"end\",\"e\":true}"
+    },
+    {
+      "name": "restart resets lives + distance",
+      "ok": true,
+      "detail": "{\"s\":\"play\",\"l\":3,\"d\":8.341666666666658}"
+    },
+    {
+      "name": "farmer catch shows CAUGHT end screen",
+      "ok": true,
+      "detail": "{\"s\":\"end\",\"c\":true}"
+    },
+    {
+      "name": "R key restarts the game",
+      "ok": true,
+      "detail": "play"
+    },
+    {
+      "name": "synth audio calls do not throw",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "name": "?shot=start renders title",
+      "ok": true,
+      "detail": "{\"s\":\"title\",\"e\":false,\"c\":false}"
+    },
+    {
+      "name": "?shot=play renders play",
+      "ok": true,
+      "detail": "{\"s\":\"play\",\"e\":false,\"c\":false}"
+    },
+    {
+      "name": "?shot=end renders end (escaped)",
+      "ok": true,
+      "detail": "{\"s\":\"end\",\"e\":true,\"c\":false}"
+    },
+    {
+      "name": "?shot=caught renders end (caught)",
+      "ok": true,
+      "detail": "{\"s\":\"end\",\"e\":false,\"c\":true}"
+    },
+    {
+      "name": "no console errors / exceptions",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no network requests outside localhost",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "consoleErrors": [],
+  "badRequests": []
+}
